@@ -1,55 +1,103 @@
-// Auto-generado por GitHub Actions - 2026-12-13T07:43:48.395Z
+// Auto-generado por GitHub Actions - 2026-12-13T23:09:19.566Z
 window.AEMET_AVISOS = {
-  "generated_at": "2026-12-13T07:43:48.395Z",
+  "generated_at": "2026-12-13T23:09:19.566Z",
   "source": "AEMET OpenData API",
   "total_avisos": 20,
   "avisos": [
     {
       "icon": "🌊",
-      "provincia": "Meseta cacereña",
-      "fenomeno": "Aviso de nieblas de nivel amarillo. Meseta cacereña",
+      "provincia": "Sur de Huesca",
+      "fenomeno": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
       "nivel": "Naranja",
-      "text": "Meseta cacereña: Aviso de nieblas de nivel amarillo. Meseta cacereña (Naranja) (AEMET)",
+      "text": "Sur de Huesca: Aviso de nieblas de nivel amarillo. Sur de Huesca (Naranja) (AEMET)",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
     },
     {
       "icon": "⚠️",
-      "provincia": "Meseta cacereña",
-      "fenomeno": "Moderate fog warning. Meseta cacereña",
+      "provincia": "Sur de Huesca",
+      "fenomeno": "Moderate fog warning. Sur de Huesca",
       "nivel": "Naranja",
-      "text": "Meseta cacereña: Moderate fog warning. Meseta cacereña (Naranja) (AEMET)",
+      "text": "Sur de Huesca: Moderate fog warning. Sur de Huesca (Naranja) (AEMET)",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
     },
     {
       "icon": "🌊",
-      "provincia": "Meseta cacereña",
-      "fenomeno": "Aviso de nieblas de nivel amarillo. Meseta cacereña",
+      "provincia": "Depresión central de Lleida",
+      "fenomeno": "Aviso de nieblas de nivel amarillo. Depresión central de Lleida",
       "nivel": "Naranja",
-      "text": "Meseta cacereña: Aviso de nieblas de nivel amarillo. Meseta cacereña (Naranja) (AEMET)",
+      "text": "Depresión central de Lleida: Aviso de nieblas de nivel amarillo. Depresión central de Lleida (Naranja) (AEMET)",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
     },
     {
       "icon": "⚠️",
-      "provincia": "Meseta cacereña",
-      "fenomeno": "Moderate fog warning. Meseta cacereña",
+      "provincia": "Depresión central de Lleida",
+      "fenomeno": "Moderate fog warning. Depresión central de Lleida",
       "nivel": "Naranja",
-      "text": "Meseta cacereña: Moderate fog warning. Meseta cacereña (Naranja) (AEMET)",
+      "text": "Depresión central de Lleida: Moderate fog warning. Depresión central de Lleida (Naranja) (AEMET)",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
     },
     {
       "icon": "🌊",
-      "provincia": "Parameras de Molina",
-      "fenomeno": "Aviso de nieblas de nivel amarillo. Parameras de Molina",
+      "provincia": "Sur de Huesca",
+      "fenomeno": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
       "nivel": "Naranja",
-      "text": "Parameras de Molina: Aviso de nieblas de nivel amarillo. Parameras de Molina (Naranja) (AEMET)",
+      "text": "Sur de Huesca: Aviso de nieblas de nivel amarillo. Sur de Huesca (Naranja) (AEMET)",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
     },
     {
       "icon": "⚠️",
-      "provincia": "Parameras de Molina",
-      "fenomeno": "Moderate fog warning. Parameras de Molina",
+      "provincia": "Sur de Huesca",
+      "fenomeno": "Moderate fog warning. Sur de Huesca",
       "nivel": "Naranja",
-      "text": "Parameras de Molina: Moderate fog warning. Parameras de Molina (Naranja) (AEMET)",
+      "text": "Sur de Huesca: Moderate fog warning. Sur de Huesca (Naranja) (AEMET)",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    },
+    {
+      "icon": "🌊",
+      "provincia": "Depresión central de Lleida",
+      "fenomeno": "Aviso de nieblas de nivel amarillo. Depresión central de Lleida",
+      "nivel": "Naranja",
+      "text": "Depresión central de Lleida: Aviso de nieblas de nivel amarillo. Depresión central de Lleida (Naranja) (AEMET)",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    },
+    {
+      "icon": "⚠️",
+      "provincia": "Depresión central de Lleida",
+      "fenomeno": "Moderate fog warning. Depresión central de Lleida",
+      "nivel": "Naranja",
+      "text": "Depresión central de Lleida: Moderate fog warning. Depresión central de Lleida (Naranja) (AEMET)",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    },
+    {
+      "icon": "🌊",
+      "provincia": "Sur de Huesca",
+      "fenomeno": "Aviso de nieblas de nivel amarillo. Sur de Huesca",
+      "nivel": "Naranja",
+      "text": "Sur de Huesca: Aviso de nieblas de nivel amarillo. Sur de Huesca (Naranja) (AEMET)",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    },
+    {
+      "icon": "⚠️",
+      "provincia": "Sur de Huesca",
+      "fenomeno": "Moderate fog warning. Sur de Huesca",
+      "nivel": "Naranja",
+      "text": "Sur de Huesca: Moderate fog warning. Sur de Huesca (Naranja) (AEMET)",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    },
+    {
+      "icon": "🌊",
+      "provincia": "Depresión central de Lleida",
+      "fenomeno": "Aviso de nieblas de nivel amarillo. Depresión central de Lleida",
+      "nivel": "Naranja",
+      "text": "Depresión central de Lleida: Aviso de nieblas de nivel amarillo. Depresión central de Lleida (Naranja) (AEMET)",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    },
+    {
+      "icon": "⚠️",
+      "provincia": "Depresión central de Lleida",
+      "fenomeno": "Moderate fog warning. Depresión central de Lleida",
+      "nivel": "Naranja",
+      "text": "Depresión central de Lleida: Moderate fog warning. Depresión central de Lleida (Naranja) (AEMET)",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
     },
     {
@@ -114,54 +162,6 @@ window.AEMET_AVISOS = {
       "fenomeno": "Moderate fog warning. Meseta de León",
       "nivel": "Naranja",
       "text": "Meseta de León: Moderate fog warning. Meseta de León (Naranja) (AEMET)",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    },
-    {
-      "icon": "🌊",
-      "provincia": "Meseta de Palencia",
-      "fenomeno": "Aviso de nieblas de nivel amarillo. Meseta de Palencia",
-      "nivel": "Naranja",
-      "text": "Meseta de Palencia: Aviso de nieblas de nivel amarillo. Meseta de Palencia (Naranja) (AEMET)",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    },
-    {
-      "icon": "⚠️",
-      "provincia": "Meseta de Palencia",
-      "fenomeno": "Moderate fog warning. Meseta de Palencia",
-      "nivel": "Naranja",
-      "text": "Meseta de Palencia: Moderate fog warning. Meseta de Palencia (Naranja) (AEMET)",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    },
-    {
-      "icon": "🌊",
-      "provincia": "Meseta de Salamanca",
-      "fenomeno": "Aviso de nieblas de nivel amarillo. Meseta de Salamanca",
-      "nivel": "Naranja",
-      "text": "Meseta de Salamanca: Aviso de nieblas de nivel amarillo. Meseta de Salamanca (Naranja) (AEMET)",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    },
-    {
-      "icon": "⚠️",
-      "provincia": "Meseta de Salamanca",
-      "fenomeno": "Moderate fog warning. Meseta de Salamanca",
-      "nivel": "Naranja",
-      "text": "Meseta de Salamanca: Moderate fog warning. Meseta de Salamanca (Naranja) (AEMET)",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    },
-    {
-      "icon": "🌊",
-      "provincia": "Meseta de Segovia",
-      "fenomeno": "Aviso de nieblas de nivel amarillo. Meseta de Segovia",
-      "nivel": "Naranja",
-      "text": "Meseta de Segovia: Aviso de nieblas de nivel amarillo. Meseta de Segovia (Naranja) (AEMET)",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    },
-    {
-      "icon": "⚠️",
-      "provincia": "Meseta de Segovia",
-      "fenomeno": "Moderate fog warning. Meseta de Segovia",
-      "nivel": "Naranja",
-      "text": "Meseta de Segovia: Moderate fog warning. Meseta de Segovia (Naranja) (AEMET)",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
     }
   ]
