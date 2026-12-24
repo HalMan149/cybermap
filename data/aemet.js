@@ -1,6 +1,6 @@
-// Auto-generado por GitHub Actions - 2026-12-24T10:55:14.014Z
+// Auto-generado por GitHub Actions - 2026-12-24T17:29:40.303Z
 window.AEMET_AVISOS = {
-  "generated_at": "2026-12-24T10:55:14.014Z",
+  "generated_at": "2026-12-24T17:29:40.303Z",
   "source": "AEMET OpenData API",
   "total_avisos": 20,
   "avisos": [
