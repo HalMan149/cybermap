@@ -1,19 +1,577 @@
-// Auto-generado por GitHub Actions - 2026-12-30T07:07:07.645Z
+// Auto-generado por GitHub Actions - 2026-12-30T15:02:12.237Z
 window.CYBER_EVENTS = {
-  "generated_at": "2026-12-30T07:07:07.645Z",
-  "total_events": 186,
+  "generated_at": "2026-12-30T15:02:12.237Z",
+  "total_events": 217,
   "sources": {
     "firehol": 46,
-    "ransomware": 79,
+    "ransomware": 80,
     "feodo": 1,
     "ipsum": 30,
     "blocklist": 30,
-    "sans": 0
+    "sans": 30
   },
   "events": [
     {
+      "id": "sans-167.94.145.26",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.26",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 3986
+    },
+    {
+      "id": "sans-167.94.145.17",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.17",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 3984
+    },
+    {
+      "id": "sans-167.94.145.18",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.18",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 3968
+    },
+    {
+      "id": "sans-167.94.145.19",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.19",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 3963
+    },
+    {
+      "id": "sans-147.203.255.20",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "147.203.255.20",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 3951
+    },
+    {
+      "id": "sans-71.6.135.131",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "71.6.135.131",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 3902
+    },
+    {
+      "id": "sans-71.6.147.254",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "71.6.147.254",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 2883
+    },
+    {
+      "id": "sans-94.102.49.193",
+      "ts": "2026-12-30T15:02:11.719Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "94.102.49.193",
+      "src_geo": {
+        "lat": 52.3716,
+        "lon": 4.8883,
+        "cc": "The Netherlands"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 2581
+    },
+    {
+      "id": "sans-91.191.209.198",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "91.191.209.198",
+      "src_geo": {
+        "lat": 42.696,
+        "lon": 23.332,
+        "cc": "Bulgaria"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 8153
+    },
+    {
+      "id": "sans-185.94.111.1",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "185.94.111.1",
+      "src_geo": {
+        "lat": 55.7386,
+        "lon": 37.6068,
+        "cc": "Russia"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 7310
+    },
+    {
+      "id": "sans-74.50.61.103",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "74.50.61.103",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 5888
+    },
+    {
+      "id": "sans-66.240.205.34",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "66.240.205.34",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4671
+    },
+    {
+      "id": "sans-207.90.244.6",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "207.90.244.6",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4525
+    },
+    {
+      "id": "sans-80.82.77.33",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "80.82.77.33",
+      "src_geo": {
+        "lat": 52.3716,
+        "lon": 4.8883,
+        "cc": "The Netherlands"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4497
+    },
+    {
+      "id": "sans-80.82.77.139",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "80.82.77.139",
+      "src_geo": {
+        "lat": 52.3716,
+        "lon": 4.8883,
+        "cc": "The Netherlands"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4488
+    },
+    {
+      "id": "sans-207.90.244.3",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "207.90.244.3",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4466
+    },
+    {
+      "id": "sans-71.6.199.23",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "71.6.199.23",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4282
+    },
+    {
+      "id": "sans-167.94.145.27",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.27",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4112
+    },
+    {
+      "id": "sans-167.94.145.29",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.29",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4105
+    },
+    {
+      "id": "sans-167.94.145.25",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.25",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4103
+    },
+    {
+      "id": "sans-167.94.145.16",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.16",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4078
+    },
+    {
+      "id": "sans-167.94.145.28",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.28",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4074
+    },
+    {
+      "id": "sans-167.94.145.24",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.24",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4062
+    },
+    {
+      "id": "sans-167.94.145.30",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.30",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4055
+    },
+    {
+      "id": "sans-167.94.145.31",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.31",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4046
+    },
+    {
+      "id": "sans-93.174.95.106",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "93.174.95.106",
+      "src_geo": {
+        "lat": 52.3716,
+        "lon": 4.8883,
+        "cc": "The Netherlands"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4044
+    },
+    {
+      "id": "sans-167.94.145.20",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.20",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4038
+    },
+    {
+      "id": "sans-167.94.145.22",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.22",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4034
+    },
+    {
+      "id": "sans-167.94.145.23",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.23",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 4031
+    },
+    {
+      "id": "sans-167.94.145.21",
+      "ts": "2026-12-30T15:02:11.718Z",
+      "feed": "sans-isc",
+      "type": "honeypot-attack",
+      "indicator": "167.94.145.21",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Scanner",
+        "confidence": "low"
+      },
+      "attacks": 3996
+    },
+    {
+      "id": "blocklist-1.187.171.173",
+      "ts": "2026-12-30T15:02:11.529Z",
+      "feed": "blocklist.de",
+      "type": "ssh-ftp-attack",
+      "indicator": "1.187.171.173",
+      "src_geo": {
+        "lat": 22.717,
+        "lon": 75.8337,
+        "cc": "India"
+      },
+      "actor": {
+        "name": "Attacker",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "blocklist-1.187.171.36",
+      "ts": "2026-12-30T15:02:11.529Z",
+      "feed": "blocklist.de",
+      "type": "ssh-ftp-attack",
+      "indicator": "1.187.171.36",
+      "src_geo": {
+        "lat": 22.717,
+        "lon": 75.8337,
+        "cc": "India"
+      },
+      "actor": {
+        "name": "Attacker",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "blocklist-1.187.171.48",
+      "ts": "2026-12-30T15:02:11.529Z",
+      "feed": "blocklist.de",
+      "type": "ssh-ftp-attack",
+      "indicator": "1.187.171.48",
+      "src_geo": {
+        "lat": 22.717,
+        "lon": 75.8337,
+        "cc": "India"
+      },
+      "actor": {
+        "name": "Attacker",
+        "confidence": "low"
+      }
+    },
+    {
       "id": "blocklist-1.187.222.52",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.187.222.52",
@@ -29,7 +587,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.187.222.68",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.187.222.68",
@@ -45,7 +603,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.194.219.250",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.194.219.250",
@@ -61,7 +619,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.2.252.192",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.2.252.192",
@@ -77,7 +635,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.212.225.99",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.212.225.99",
@@ -93,7 +651,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.214.214.114",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.214.214.114",
@@ -109,7 +667,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.215.233.74",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.215.233.74",
@@ -125,7 +683,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.22.229.211",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.22.229.211",
@@ -140,8 +698,24 @@ window.CYBER_EVENTS = {
       }
     },
     {
+      "id": "blocklist-1.221.195.174",
+      "ts": "2026-12-30T15:02:11.529Z",
+      "feed": "blocklist.de",
+      "type": "ssh-ftp-attack",
+      "indicator": "1.221.195.174",
+      "src_geo": {
+        "lat": 37.5681,
+        "lon": 126.8998,
+        "cc": "South Korea"
+      },
+      "actor": {
+        "name": "Attacker",
+        "confidence": "low"
+      }
+    },
+    {
       "id": "blocklist-1.222.42.237",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.222.42.237",
@@ -157,7 +731,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.222.80.212",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.222.80.212",
@@ -173,7 +747,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.226.84.248",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.226.84.248",
@@ -189,7 +763,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.234.2.108",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.234.2.108",
@@ -205,7 +779,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.234.2.45",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.234.2.45",
@@ -221,7 +795,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.234.53.65",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.234.53.65",
@@ -237,7 +811,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.235.183.146",
-      "ts": "2026-12-30T07:07:06.914Z",
+      "ts": "2026-12-30T15:02:11.529Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.235.183.146",
@@ -252,72 +826,8 @@ window.CYBER_EVENTS = {
       }
     },
     {
-      "id": "blocklist-1.235.192.130",
-      "ts": "2026-12-30T07:07:06.914Z",
-      "feed": "blocklist.de",
-      "type": "ssh-ftp-attack",
-      "indicator": "1.235.192.130",
-      "src_geo": {
-        "lat": 37.4909,
-        "lon": 127.0452,
-        "cc": "South Korea"
-      },
-      "actor": {
-        "name": "Attacker",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "blocklist-1.235.192.131",
-      "ts": "2026-12-30T07:07:06.914Z",
-      "feed": "blocklist.de",
-      "type": "ssh-ftp-attack",
-      "indicator": "1.235.192.131",
-      "src_geo": {
-        "lat": 37.4909,
-        "lon": 127.0452,
-        "cc": "South Korea"
-      },
-      "actor": {
-        "name": "Attacker",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "blocklist-1.235.192.214",
-      "ts": "2026-12-30T07:07:06.914Z",
-      "feed": "blocklist.de",
-      "type": "ssh-ftp-attack",
-      "indicator": "1.235.192.214",
-      "src_geo": {
-        "lat": 37.4909,
-        "lon": 127.0452,
-        "cc": "South Korea"
-      },
-      "actor": {
-        "name": "Attacker",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "blocklist-1.239.120.102",
-      "ts": "2026-12-30T07:07:06.914Z",
-      "feed": "blocklist.de",
-      "type": "ssh-ftp-attack",
-      "indicator": "1.239.120.102",
-      "src_geo": {
-        "lat": 37.7396,
-        "lon": 127.0539,
-        "cc": "South Korea"
-      },
-      "actor": {
-        "name": "Attacker",
-        "confidence": "low"
-      }
-    },
-    {
       "id": "blocklist-1.1.220.166",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.1.220.166",
@@ -333,7 +843,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.13.13.239",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.13.13.239",
@@ -349,7 +859,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.13.79.144",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.13.79.144",
@@ -365,7 +875,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.14.1.5",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.14.1.5",
@@ -380,8 +890,24 @@ window.CYBER_EVENTS = {
       }
     },
     {
+      "id": "blocklist-1.14.190.31",
+      "ts": "2026-12-30T15:02:11.528Z",
+      "feed": "blocklist.de",
+      "type": "ssh-ftp-attack",
+      "indicator": "1.14.190.31",
+      "src_geo": {
+        "lat": 23.1181,
+        "lon": 113.2539,
+        "cc": "China"
+      },
+      "actor": {
+        "name": "Attacker",
+        "confidence": "low"
+      }
+    },
+    {
       "id": "blocklist-1.15.156.83",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.15.156.83",
@@ -397,7 +923,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.15.86.179",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.15.86.179",
@@ -413,7 +939,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.162.202.173",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.162.202.173",
@@ -429,7 +955,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.178.141.40",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.178.141.40",
@@ -445,7 +971,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.179.247.18",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.179.247.18",
@@ -461,7 +987,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "blocklist-1.179.78.146",
-      "ts": "2026-12-30T07:07:06.913Z",
+      "ts": "2026-12-30T15:02:11.528Z",
       "feed": "blocklist.de",
       "type": "ssh-ftp-attack",
       "indicator": "1.179.78.146",
@@ -476,58 +1002,8 @@ window.CYBER_EVENTS = {
       }
     },
     {
-      "id": "blocklist-1.187.171.173",
-      "ts": "2026-12-30T07:07:06.913Z",
-      "feed": "blocklist.de",
-      "type": "ssh-ftp-attack",
-      "indicator": "1.187.171.173",
-      "src_geo": {
-        "lat": 22.717,
-        "lon": 75.8337,
-        "cc": "India"
-      },
-      "actor": {
-        "name": "Attacker",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "ipsum-193.47.62.149",
-      "ts": "2026-12-30T07:07:06.904Z",
-      "feed": "ipsum",
-      "type": "malware-ip",
-      "indicator": "193.47.62.149",
-      "src_geo": {
-        "lat": 42.696,
-        "lon": 23.332,
-        "cc": "Bulgaria"
-      },
-      "actor": {
-        "name": "Malware",
-        "confidence": "low"
-      },
-      "score": 11
-    },
-    {
-      "id": "ipsum-85.217.149.35",
-      "ts": "2026-12-30T07:07:06.904Z",
-      "feed": "ipsum",
-      "type": "malware-ip",
-      "indicator": "85.217.149.35",
-      "src_geo": {
-        "lat": 45.3161,
-        "lon": -73.8736,
-        "cc": "Canada"
-      },
-      "actor": {
-        "name": "Malware",
-        "confidence": "low"
-      },
-      "score": 10
-    },
-    {
       "id": "ipsum-2.57.121.112",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "2.57.121.112",
@@ -544,7 +1020,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-64.62.197.92",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "64.62.197.92",
@@ -561,7 +1037,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.129",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.129",
@@ -578,7 +1054,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.195.35",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.195.35",
@@ -595,7 +1071,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.195.83",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.195.83",
@@ -612,7 +1088,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.195.105",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.195.105",
@@ -629,7 +1105,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-85.217.149.61",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "85.217.149.61",
@@ -646,7 +1122,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-193.47.62.152",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "193.47.62.152",
@@ -663,7 +1139,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-193.47.62.153",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "193.47.62.153",
@@ -680,7 +1156,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-2.57.122.164",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "2.57.122.164",
@@ -697,7 +1173,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-31.14.32.4",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "31.14.32.4",
@@ -714,7 +1190,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-35.210.19.110",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "35.210.19.110",
@@ -731,7 +1207,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-35.210.173.193",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "35.210.173.193",
@@ -748,7 +1224,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-45.156.128.63",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "45.156.128.63",
@@ -765,7 +1241,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-46.151.178.14",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "46.151.178.14",
@@ -782,7 +1258,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-64.62.197.32",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "64.62.197.32",
@@ -799,7 +1275,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-64.62.197.77",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "64.62.197.77",
@@ -816,7 +1292,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-65.49.1.172",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "65.49.1.172",
@@ -833,7 +1309,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.36",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.36",
@@ -850,7 +1326,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.37",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.37",
@@ -867,7 +1343,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.100",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.100",
@@ -884,7 +1360,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.102",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.102",
@@ -901,7 +1377,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.131",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.131",
@@ -918,7 +1394,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.180",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.180",
@@ -935,7 +1411,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.181",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.181",
@@ -952,7 +1428,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.184",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.184",
@@ -969,7 +1445,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.196",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.196",
@@ -986,7 +1462,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "ipsum-66.132.172.214",
-      "ts": "2026-12-30T07:07:06.904Z",
+      "ts": "2026-12-30T15:02:11.392Z",
       "feed": "ipsum",
       "type": "malware-ip",
       "indicator": "66.132.172.214",
@@ -1002,184 +1478,42 @@ window.CYBER_EVENTS = {
       "score": 8
     },
     {
-      "id": "firehol-23.148.146.0",
-      "ts": "2026-12-30T07:07:06.654Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "23.148.146.0",
+      "id": "ipsum-193.47.62.149",
+      "ts": "2026-12-30T15:02:11.391Z",
+      "feed": "ipsum",
+      "type": "malware-ip",
+      "indicator": "193.47.62.149",
       "src_geo": {
-        "lat": 39.9599,
-        "lon": -75.1585,
-        "cc": "United States"
+        "lat": 42.696,
+        "lon": 23.332,
+        "cc": "Bulgaria"
       },
       "actor": {
-        "name": "Unknown",
+        "name": "Malware",
         "confidence": "low"
-      }
+      },
+      "score": 11
     },
     {
-      "id": "firehol-23.164.152.0",
-      "ts": "2026-12-30T07:07:06.654Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "23.164.152.0",
+      "id": "ipsum-85.217.149.35",
+      "ts": "2026-12-30T15:02:11.391Z",
+      "feed": "ipsum",
+      "type": "malware-ip",
+      "indicator": "85.217.149.35",
       "src_geo": {
-        "lat": 37.751,
-        "lon": -97.822,
-        "cc": "United States"
+        "lat": 45.3161,
+        "lon": -73.8736,
+        "cc": "Canada"
       },
       "actor": {
-        "name": "Unknown",
+        "name": "Malware",
         "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-23.172.112.0",
-      "ts": "2026-12-30T07:07:06.654Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "23.172.112.0",
-      "src_geo": {
-        "lat": 37.751,
-        "lon": -97.822,
-        "cc": "United States"
       },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-23.176.184.0",
-      "ts": "2026-12-30T07:07:06.654Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "23.176.184.0",
-      "src_geo": {
-        "lat": 37.751,
-        "lon": -97.822,
-        "cc": "United States"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-5.175.189.0",
-      "ts": "2026-12-30T07:07:06.653Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "5.175.189.0",
-      "src_geo": {
-        "lat": 52.352,
-        "lon": 4.9392,
-        "cc": "The Netherlands"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-5.175.253.0",
-      "ts": "2026-12-30T07:07:06.653Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "5.175.253.0",
-      "src_geo": {
-        "lat": 51.2993,
-        "lon": 9.491,
-        "cc": "Germany"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-5.183.60.0",
-      "ts": "2026-12-30T07:07:06.653Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "5.183.60.0",
-      "src_geo": {
-        "lat": 51.4964,
-        "lon": -0.1224,
-        "cc": "United Kingdom"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-5.188.236.0",
-      "ts": "2026-12-30T07:07:06.653Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "5.188.236.0",
-      "src_geo": {
-        "lat": 55.7386,
-        "lon": 37.6068,
-        "cc": "Russia"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-5.230.201.0",
-      "ts": "2026-12-30T07:07:06.653Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "5.230.201.0",
-      "src_geo": {
-        "lat": 52.3824,
-        "lon": 4.8995,
-        "cc": "The Netherlands"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-5.231.63.0",
-      "ts": "2026-12-30T07:07:06.653Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "5.231.63.0",
-      "src_geo": {
-        "lat": 32.7889,
-        "lon": -96.8021,
-        "cc": "United States"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
-    },
-    {
-      "id": "firehol-9.247.19.0",
-      "ts": "2026-12-30T07:07:06.653Z",
-      "feed": "firehol",
-      "type": "malicious-ip",
-      "indicator": "9.247.19.0",
-      "src_geo": {
-        "lat": 23.75,
-        "lon": 54.5,
-        "cc": "United Arab Emirates"
-      },
-      "actor": {
-        "name": "Unknown",
-        "confidence": "low"
-      }
+      "score": 10
     },
     {
       "id": "firehol-9.247.26.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "9.247.26.0",
@@ -1195,7 +1529,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-14.128.32.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "14.128.32.0",
@@ -1211,7 +1545,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-14.128.48.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "14.128.48.0",
@@ -1227,7 +1561,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-14.152.94.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "14.152.94.0",
@@ -1243,7 +1577,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-19.200.0.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "19.200.0.0",
@@ -1259,7 +1593,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.94.145.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.94.145.0",
@@ -1275,7 +1609,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.94.252.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.94.252.0",
@@ -1291,7 +1625,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.128.48.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.128.48.0",
@@ -1307,7 +1641,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.129.252.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.129.252.0",
@@ -1323,7 +1657,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.132.164.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.132.164.0",
@@ -1339,7 +1673,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.142.16.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.142.16.0",
@@ -1355,7 +1689,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.143.16.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.143.16.0",
@@ -1371,7 +1705,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.146.240.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.146.240.0",
@@ -1387,7 +1721,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.146.242.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.146.242.0",
@@ -1403,7 +1737,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.147.52.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.147.52.0",
@@ -1419,7 +1753,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.147.148.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.147.148.0",
@@ -1435,7 +1769,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.147.156.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.147.156.0",
@@ -1451,7 +1785,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.147.164.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.147.164.0",
@@ -1467,7 +1801,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-23.148.144.0",
-      "ts": "2026-12-30T07:07:06.653Z",
+      "ts": "2026-12-30T15:02:11.154Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "23.148.144.0",
@@ -1482,8 +1816,72 @@ window.CYBER_EVENTS = {
       }
     },
     {
+      "id": "firehol-23.148.146.0",
+      "ts": "2026-12-30T15:02:11.154Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "23.148.146.0",
+      "src_geo": {
+        "lat": 39.9599,
+        "lon": -75.1585,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-23.164.152.0",
+      "ts": "2026-12-30T15:02:11.154Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "23.164.152.0",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-23.172.112.0",
+      "ts": "2026-12-30T15:02:11.154Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "23.172.112.0",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-23.176.184.0",
+      "ts": "2026-12-30T15:02:11.154Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "23.176.184.0",
+      "src_geo": {
+        "lat": 37.751,
+        "lon": -97.822,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
       "id": "firehol-2.27.5.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.27.5.0",
@@ -1499,7 +1897,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-2.27.62.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.27.62.0",
@@ -1515,7 +1913,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-2.56.192.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.56.192.0",
@@ -1531,7 +1929,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-2.57.122.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.57.122.0",
@@ -1547,7 +1945,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-2.57.232.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.57.232.0",
@@ -1563,7 +1961,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-2.58.56.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.58.56.0",
@@ -1579,7 +1977,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-2.59.152.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.59.152.0",
@@ -1595,7 +1993,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-5.42.92.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "5.42.92.0",
@@ -1611,7 +2009,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-5.101.86.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "5.101.86.0",
@@ -1627,7 +2025,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-5.105.220.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "5.105.220.0",
@@ -1643,7 +2041,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-5.175.169.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "5.175.169.0",
@@ -1659,7 +2057,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-5.175.182.0",
-      "ts": "2026-12-30T07:07:06.652Z",
+      "ts": "2026-12-30T15:02:11.153Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "5.175.182.0",
@@ -1674,8 +2072,120 @@ window.CYBER_EVENTS = {
       }
     },
     {
+      "id": "firehol-5.175.189.0",
+      "ts": "2026-12-30T15:02:11.153Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "5.175.189.0",
+      "src_geo": {
+        "lat": 52.352,
+        "lon": 4.9392,
+        "cc": "The Netherlands"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-5.175.253.0",
+      "ts": "2026-12-30T15:02:11.153Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "5.175.253.0",
+      "src_geo": {
+        "lat": 51.2993,
+        "lon": 9.491,
+        "cc": "Germany"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-5.183.60.0",
+      "ts": "2026-12-30T15:02:11.153Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "5.183.60.0",
+      "src_geo": {
+        "lat": 51.4964,
+        "lon": -0.1224,
+        "cc": "United Kingdom"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-5.188.236.0",
+      "ts": "2026-12-30T15:02:11.153Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "5.188.236.0",
+      "src_geo": {
+        "lat": 55.7386,
+        "lon": 37.6068,
+        "cc": "Russia"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-5.230.201.0",
+      "ts": "2026-12-30T15:02:11.153Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "5.230.201.0",
+      "src_geo": {
+        "lat": 52.3824,
+        "lon": 4.8995,
+        "cc": "The Netherlands"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-5.231.63.0",
+      "ts": "2026-12-30T15:02:11.153Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "5.231.63.0",
+      "src_geo": {
+        "lat": 32.7889,
+        "lon": -96.8021,
+        "cc": "United States"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "firehol-9.247.19.0",
+      "ts": "2026-12-30T15:02:11.153Z",
+      "feed": "firehol",
+      "type": "malicious-ip",
+      "indicator": "9.247.19.0",
+      "src_geo": {
+        "lat": 23.75,
+        "lon": 54.5,
+        "cc": "United Arab Emirates"
+      },
+      "actor": {
+        "name": "Unknown",
+        "confidence": "low"
+      }
+    },
+    {
       "id": "firehol-1.10.16.0",
-      "ts": "2026-12-30T07:07:06.651Z",
+      "ts": "2026-12-30T15:02:11.152Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "1.10.16.0",
@@ -1691,7 +2201,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-1.19.0.0",
-      "ts": "2026-12-30T07:07:06.651Z",
+      "ts": "2026-12-30T15:02:11.152Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "1.19.0.0",
@@ -1707,7 +2217,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-1.32.128.0",
-      "ts": "2026-12-30T07:07:06.651Z",
+      "ts": "2026-12-30T15:02:11.152Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "1.32.128.0",
@@ -1723,7 +2233,7 @@ window.CYBER_EVENTS = {
     },
     {
       "id": "firehol-2.26.75.0",
-      "ts": "2026-12-30T07:07:06.651Z",
+      "ts": "2026-12-30T15:02:11.152Z",
       "feed": "firehol",
       "type": "malicious-ip",
       "indicator": "2.26.75.0",
@@ -1738,14 +2248,194 @@ window.CYBER_EVENTS = {
       }
     },
     {
+      "id": "ransomware-http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-bcbsil",
+      "ts": "2026-12-30T03:25:55.301Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "Blue Cross and Blue Shield of Illinois",
+      "src_geo": {
+        "lat": 38.20610929490627,
+        "lon": -93.58154838204456,
+        "cc": "US"
+      },
+      "actor": {
+        "name": "N0n",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "Blue Cross and Blue Shield of Illinois",
+        "country": "US"
+      }
+    },
+    {
+      "id": "ransomware-http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-bcbsaz",
+      "ts": "2026-12-30T00:25:51.131Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "Blue Cross Blue Shield of Arizona",
+      "src_geo": {
+        "lat": 37.264704832143806,
+        "lon": -95.95544848741983,
+        "cc": "US"
+      },
+      "actor": {
+        "name": "N0n",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "Blue Cross Blue Shield of Arizona",
+        "country": "US"
+      }
+    },
+    {
+      "id": "ransomware-http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-bcbstx",
+      "ts": "2026-12-30T00:25:11.722Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "Blue Cross and Blue Shield of Texas",
+      "src_geo": {
+        "lat": 36.12030288098186,
+        "lon": -94.1426315187129,
+        "cc": "US"
+      },
+      "actor": {
+        "name": "N0n",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "Blue Cross and Blue Shield of Texas",
+        "country": "US"
+      }
+    },
+    {
+      "id": "ransomware-http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-bcbsok",
+      "ts": "2026-12-30T00:24:36.025Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "Blue Cross Blue Shield of Oklahoma",
+      "src_geo": {
+        "lat": 35.634644657439466,
+        "lon": -97.74386989635623,
+        "cc": "US"
+      },
+      "actor": {
+        "name": "N0n",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "Blue Cross Blue Shield of Oklahoma",
+        "country": "US"
+      }
+    },
+    {
+      "id": "ransomware-http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-bcbsmt",
+      "ts": "2026-12-30T00:24:00.073Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "Blue Cross and Blue Shield of Montana",
+      "src_geo": {
+        "lat": 35.1051610581352,
+        "lon": -95.76233788857837,
+        "cc": "US"
+      },
+      "actor": {
+        "name": "N0n",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "Blue Cross and Blue Shield of Montana",
+        "country": "US"
+      }
+    },
+    {
+      "id": "ransomware-http://lockbitapt67g6rwzjbcxnww5efpg4qok6vpfeth7wx3okj52ks4wtad.onion/post/17100b2b109fc369ccbe64137b8475cb",
+      "ts": "2026-12-29T23:52:02.802Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "studiodechiara.eu",
+      "src_geo": {
+        "lat": 42.104629092756554,
+        "lon": 10.588607942306854,
+        "cc": "IT"
+      },
+      "actor": {
+        "name": "lockbit5",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "studiodechiara.eu",
+        "country": "IT"
+      }
+    },
+    {
+      "id": "ransomware-http://wasp7s3zs46vu5speix3okpm46u775nzzuf6li64w4jduvr4vy2gnlid.onion/listing/4f936d59dec1102b",
+      "ts": "2026-12-29T23:29:36.568Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "Co-op Kyushu",
+      "src_geo": {
+        "lat": 34.93369069243504,
+        "lon": 138.89144065219125,
+        "cc": "JP"
+      },
+      "actor": {
+        "name": "Wasp",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "Co-op Kyushu",
+        "country": "JP"
+      }
+    },
+    {
+      "id": "ransomware-https://duskvault.li/leak/mccabes/",
+      "ts": "2026-12-29T23:20:58.863Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "mccabes.com",
+      "src_geo": {
+        "lat": 37.98440763743158,
+        "lon": -95.41105437127642,
+        "cc": "US"
+      },
+      "actor": {
+        "name": "2027 Dataleaks",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "mccabes.com",
+        "country": "US"
+      }
+    },
+    {
+      "id": "ransomware-https://duskvault.li/leak/gpdgroupcom/",
+      "ts": "2026-12-29T23:20:22.780Z",
+      "feed": "ransomware.live",
+      "type": "ransomware-victim",
+      "indicator": "gpdgroup.com",
+      "src_geo": {
+        "lat": 38.43901470629058,
+        "lon": -95.56197792356554,
+        "cc": "US"
+      },
+      "actor": {
+        "name": "2027 Dataleaks",
+        "confidence": "high"
+      },
+      "victim": {
+        "name": "gpdgroup.com",
+        "country": "US"
+      }
+    },
+    {
       "id": "ransomware-http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion#blendresorts.com",
       "ts": "2026-12-29T22:05:54.985Z",
       "feed": "ransomware.live",
       "type": "ransomware-victim",
       "indicator": "blendresorts.com",
       "src_geo": {
-        "lat": 26.411182900986923,
-        "lon": 27.90970905374369,
+        "lat": 28.612637509045026,
+        "lon": 28.157591273525195,
         "cc": "EG"
       },
       "actor": {
@@ -1764,8 +2454,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Dorsey Trailer",
       "src_geo": {
-        "lat": 35.38124758363731,
-        "lon": -98.05254333562358,
+        "lat": 36.05746814263891,
+        "lon": -95.83577465911766,
         "cc": "US"
       },
       "actor": {
@@ -1784,8 +2474,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Howard McCray",
       "src_geo": {
-        "lat": 36.27051755578415,
-        "lon": -97.94489202813156,
+        "lat": 38.04695088164522,
+        "lon": -96.99041201962774,
         "cc": "US"
       },
       "actor": {
@@ -1804,8 +2494,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Greater Miami Convention & Visitors Bureau",
       "src_geo": {
-        "lat": 38.90946133610405,
-        "lon": -97.6933986075756,
+        "lat": 38.25546752653033,
+        "lon": -96.17725950722051,
         "cc": "US"
       },
       "actor": {
@@ -1824,8 +2514,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Vertex",
       "src_geo": {
-        "lat": 37.67407132124285,
-        "lon": -94.53497637907122,
+        "lat": 35.807408940666534,
+        "lon": -98.44256534934465,
         "cc": "US"
       },
       "actor": {
@@ -1844,8 +2534,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #11",
       "src_geo": {
-        "lat": 35.91933660269385,
-        "lon": -97.27091680238165,
+        "lat": 37.507992704136555,
+        "lon": -93.05191081750172,
         "cc": "US"
       },
       "actor": {
@@ -1864,8 +2554,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Quinault Indian Nation",
       "src_geo": {
-        "lat": 37.659918952976454,
-        "lon": -96.15956686960104,
+        "lat": 35.13189844621065,
+        "lon": -97.7016962289472,
         "cc": "US"
       },
       "actor": {
@@ -1884,8 +2574,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "PLOMBIER.IN",
       "src_geo": {
-        "lat": 47.28169930974927,
-        "lon": 3.4925942842671116,
+        "lat": 47.00829888429345,
+        "lon": 4.909856011672766,
         "cc": "FR"
       },
       "actor": {
@@ -1904,8 +2594,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Pinewood Inc",
       "src_geo": {
-        "lat": 37.49105637259975,
-        "lon": -98.2667501619036,
+        "lat": 35.12570844434458,
+        "lon": -93.93106915581367,
         "cc": "US"
       },
       "actor": {
@@ -1924,8 +2614,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Dalian BJB Infotech Co",
       "src_geo": {
-        "lat": 34.09243511893342,
-        "lon": 105.59184677949293,
+        "lat": 35.22322378847539,
+        "lon": 103.3552973601967,
         "cc": "CN"
       },
       "actor": {
@@ -1944,8 +2634,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Montview Boulevard Presbyterian Church",
       "src_geo": {
-        "lat": 35.997708717606336,
-        "lon": -94.37023686033875,
+        "lat": 36.194911588261476,
+        "lon": -98.52891899042626,
         "cc": "US"
       },
       "actor": {
@@ -1964,8 +2654,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Greenwich House",
       "src_geo": {
-        "lat": 36.08805388472122,
-        "lon": -97.89016382103766,
+        "lat": 35.37895453509129,
+        "lon": -93.62761134465691,
         "cc": "US"
       },
       "actor": {
@@ -1984,8 +2674,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Southwest Water Authority",
       "src_geo": {
-        "lat": 37.58446198058795,
-        "lon": -98.2627049533567,
+        "lat": 35.45104460090654,
+        "lon": -95.2966573366977,
         "cc": "US"
       },
       "actor": {
@@ -2004,8 +2694,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Galax Police Dept",
       "src_geo": {
-        "lat": 35.847293074815376,
-        "lon": -97.17139145966078,
+        "lat": 35.40578978278569,
+        "lon": -96.20147345636649,
         "cc": "US"
       },
       "actor": {
@@ -2024,8 +2714,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "ELECTRONIC PROCESSING SERVICES LLC",
       "src_geo": {
-        "lat": 36.22721997268018,
-        "lon": -93.6704613201495,
+        "lat": 35.23862966144248,
+        "lon": -97.55919039411143,
         "cc": "US"
       },
       "actor": {
@@ -2044,8 +2734,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Apunto Reformas",
       "src_geo": {
-        "lat": 39.70201222632281,
-        "lon": -0.8063612602222285,
+        "lat": 40.01362867378208,
+        "lon": -5.868149191124365,
         "cc": "ES"
       },
       "actor": {
@@ -2064,8 +2754,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "AGB Ingeniería",
       "src_geo": {
-        "lat": 41.121084768763,
-        "lon": -3.514850660404707,
+        "lat": 40.85747672150226,
+        "lon": -3.7137830362722553,
         "cc": "ES"
       },
       "actor": {
@@ -2084,8 +2774,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Teadit North America",
       "src_geo": {
-        "lat": 35.60034641086914,
-        "lon": -94.48374862081978,
+        "lat": 35.189211020921796,
+        "lon": -98.18893381427276,
         "cc": "US"
       },
       "actor": {
@@ -2104,8 +2794,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Abaco Systems",
       "src_geo": {
-        "lat": 38.779267810977274,
-        "lon": -94.18689236198819,
+        "lat": 35.77154546200897,
+        "lon": -94.8591613382027,
         "cc": "US"
       },
       "actor": {
@@ -2124,8 +2814,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Vishay",
       "src_geo": {
-        "lat": 36.770622032650195,
-        "lon": -95.3192458566297,
+        "lat": 37.97040507066678,
+        "lon": -97.30255908377545,
         "cc": "US"
       },
       "actor": {
@@ -2144,8 +2834,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Amkor Technology",
       "src_geo": {
-        "lat": 38.80748213243052,
-        "lon": -97.74018665642704,
+        "lat": 35.80209223899604,
+        "lon": -97.20256611855352,
         "cc": "US"
       },
       "actor": {
@@ -2164,8 +2854,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Advanced Micro Devices",
       "src_geo": {
-        "lat": 36.89470423312415,
-        "lon": -97.89466630154011,
+        "lat": 37.25326888695535,
+        "lon": -96.60304044363367,
         "cc": "US"
       },
       "actor": {
@@ -2184,8 +2874,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "IBM",
       "src_geo": {
-        "lat": 36.32038583987605,
-        "lon": -96.49043112875569,
+        "lat": 36.874547630006624,
+        "lon": -95.7998938105212,
         "cc": "US"
       },
       "actor": {
@@ -2204,8 +2894,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "First Presbyterian Church",
       "src_geo": {
-        "lat": 37.01164710111521,
-        "lon": -93.5480300538228,
+        "lat": 39.021955685663194,
+        "lon": -93.21214322834146,
         "cc": "US"
       },
       "actor": {
@@ -2224,8 +2914,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "SIRA KVINA",
       "src_geo": {
-        "lat": 61.358072602278064,
-        "lon": 8.248646553692973,
+        "lat": 61.3111087782271,
+        "lon": 8.79263914760359,
         "cc": "NO"
       },
       "actor": {
@@ -2244,8 +2934,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Pan Brothers Associates Inc.",
       "src_geo": {
-        "lat": 35.51126452218196,
-        "lon": -95.14626234277634,
+        "lat": 35.304406066681146,
+        "lon": -93.53659585522867,
         "cc": "US"
       },
       "actor": {
@@ -2264,8 +2954,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Crue Universidades Españolas",
       "src_geo": {
-        "lat": 41.33340811751618,
-        "lon": -1.8352524168875926,
+        "lat": 39.655677573837025,
+        "lon": -4.413792397153479,
         "cc": "ES"
       },
       "actor": {
@@ -2284,8 +2974,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "QuickFee",
       "src_geo": {
-        "lat": -23.413362892805445,
-        "lon": 131.5531489776947,
+        "lat": -25.082073841901533,
+        "lon": 131.44465075570307,
         "cc": "AU"
       },
       "actor": {
@@ -2304,8 +2994,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #437",
       "src_geo": {
-        "lat": 36.748889169938494,
-        "lon": -98.03185220062662,
+        "lat": 35.360509007607256,
+        "lon": -96.21930757112658,
         "cc": "US"
       },
       "actor": {
@@ -2324,8 +3014,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #436",
       "src_geo": {
-        "lat": 21.43893167124247,
-        "lon": 76.49908448777987,
+        "lat": 19.789888810280814,
+        "lon": 78.38296261135422,
         "cc": "IN"
       },
       "actor": {
@@ -2344,8 +3034,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Chewy, Inc",
       "src_geo": {
-        "lat": 38.789628020769435,
-        "lon": -96.63045285323425,
+        "lat": 37.018995759920884,
+        "lon": -98.13256330126796,
         "cc": "US"
       },
       "actor": {
@@ -2364,8 +3054,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #435",
       "src_geo": {
-        "lat": 44.49187282797606,
-        "lon": 4.285568843607034,
+        "lat": 47.627596457296285,
+        "lon": 4.5482833938340885,
         "cc": "FR"
       },
       "actor": {
@@ -2384,8 +3074,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "TriHealth",
       "src_geo": {
-        "lat": 35.14527944333536,
-        "lon": -97.33419278036797,
+        "lat": 38.28101662185912,
+        "lon": -96.53430151567204,
         "cc": "US"
       },
       "actor": {
@@ -2404,8 +3094,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #432",
       "src_geo": {
-        "lat": 37.299369310285414,
-        "lon": -96.42979317265684,
+        "lat": 36.269189895552586,
+        "lon": -96.20939530526339,
         "cc": "US"
       },
       "actor": {
@@ -2424,8 +3114,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #431",
       "src_geo": {
-        "lat": 39.0181878905069,
-        "lon": -93.2311264232359,
+        "lat": 37.46432895265775,
+        "lon": -93.40957223705982,
         "cc": "US"
       },
       "actor": {
@@ -2444,8 +3134,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #430",
       "src_geo": {
-        "lat": 57.247540279645484,
-        "lon": -107.30934713921533,
+        "lat": 56.1166457189692,
+        "lon": -104.79142743252027,
         "cc": "CA"
       },
       "actor": {
@@ -2464,8 +3154,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #429",
       "src_geo": {
-        "lat": 38.03961842503948,
-        "lon": -93.21101303777832,
+        "lat": 38.33129078216126,
+        "lon": -93.20893457488842,
         "cc": "US"
       },
       "actor": {
@@ -2484,8 +3174,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #428",
       "src_geo": {
-        "lat": -34.51779423495273,
-        "lon": -68.78049698946593,
+        "lat": -34.76579343330129,
+        "lon": -69.02587556880307,
         "cc": "CL"
       },
       "actor": {
@@ -2504,8 +3194,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #427",
       "src_geo": {
-        "lat": 35.77404249806078,
-        "lon": -96.66049009183962,
+        "lat": 36.37913280242618,
+        "lon": -97.28852420522409,
         "cc": "US"
       },
       "actor": {
@@ -2524,8 +3214,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #426",
       "src_geo": {
-        "lat": -29.16532800613309,
-        "lon": 24.201553915950104,
+        "lat": -29.637858281506897,
+        "lon": 20.78695478973533,
         "cc": "ZA"
       },
       "actor": {
@@ -2544,8 +3234,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Company #425",
       "src_geo": {
-        "lat": 37.701215013549785,
-        "lon": -97.39754781420012,
+        "lat": 37.81358569642376,
+        "lon": -97.33739442201806,
         "cc": "US"
       },
       "actor": {
@@ -2564,8 +3254,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Standard Insurance",
       "src_geo": {
-        "lat": 35.344841404890836,
-        "lon": -95.67432757151752,
+        "lat": 35.3968206371921,
+        "lon": -95.11980541422929,
         "cc": "US"
       },
       "actor": {
@@ -2584,8 +3274,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "KKR",
       "src_geo": {
-        "lat": 38.89623692920533,
-        "lon": -98.70845807497321,
+        "lat": 37.020142848465234,
+        "lon": -94.52936315274945,
         "cc": "US"
       },
       "actor": {
@@ -2604,8 +3294,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "iTalk Global Communications (iTalkBB)",
       "src_geo": {
-        "lat": 39.07285433447852,
-        "lon": -96.98417165237618,
+        "lat": 38.14068960252088,
+        "lon": -94.82103360268466,
         "cc": "US"
       },
       "actor": {
@@ -2624,8 +3314,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Viewit",
       "src_geo": {
-        "lat": 55.53946330873784,
-        "lon": -108.59656907622764,
+        "lat": 54.376198902470065,
+        "lon": -105.07797120745575,
         "cc": "CA"
       },
       "actor": {
@@ -2644,8 +3334,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Televere Systems",
       "src_geo": {
-        "lat": 36.85974497141216,
-        "lon": -97.51297491538037,
+        "lat": 35.200295647917414,
+        "lon": -97.19647312186626,
         "cc": "US"
       },
       "actor": {
@@ -2664,8 +3354,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Law Offices EJS",
       "src_geo": {
-        "lat": 36.9124321435241,
-        "lon": -93.60974120769784,
+        "lat": 36.399001006841914,
+        "lon": -93.88860493374531,
         "cc": "US"
       },
       "actor": {
@@ -2684,8 +3374,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Backer Landscaping",
       "src_geo": {
-        "lat": 36.276240626192454,
-        "lon": -94.36461242088069,
+        "lat": 37.39402853530298,
+        "lon": -94.96803750356871,
         "cc": "US"
       },
       "actor": {
@@ -2704,8 +3394,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Deloitte",
       "src_geo": {
-        "lat": 35.43182960287862,
-        "lon": -95.51479753365794,
+        "lat": 36.08791448015078,
+        "lon": -96.12118482052784,
         "cc": "US"
       },
       "actor": {
@@ -2724,8 +3414,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Krka Pharma India",
       "src_geo": {
-        "lat": 22.045590845293063,
-        "lon": 76.87549690752921,
+        "lat": 18.680835728635262,
+        "lon": 81.23340212656967,
         "cc": "IN"
       },
       "actor": {
@@ -2744,8 +3434,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "stoneridgeinsurance.ca",
       "src_geo": {
-        "lat": 56.75908046470529,
-        "lon": -108.76206189347828,
+        "lat": 56.016691310228666,
+        "lon": -106.29746345414223,
         "cc": "CA"
       },
       "actor": {
@@ -2764,8 +3454,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "REMASA",
       "src_geo": {
-        "lat": 41.84412290088908,
-        "lon": -4.541819796949801,
+        "lat": 40.85497373349744,
+        "lon": -2.207660358735523,
         "cc": "ES"
       },
       "actor": {
@@ -2784,8 +3474,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "QS Informatica",
       "src_geo": {
-        "lat": 41.583429408061185,
-        "lon": 13.082983300107594,
+        "lat": 42.566822145477765,
+        "lon": 12.456790090145592,
         "cc": "IT"
       },
       "actor": {
@@ -2804,8 +3494,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "BMB Gesellschaft für Materialprüfung mbH",
       "src_geo": {
-        "lat": 52.450761547884554,
-        "lon": 7.465019131180327,
+        "lat": 52.349466050129635,
+        "lon": 8.68400963224149,
         "cc": "DE"
       },
       "actor": {
@@ -2824,8 +3514,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "NIPAL",
       "src_geo": {
-        "lat": 40.58379184642456,
-        "lon": 10.678422515780678,
+        "lat": 40.31174475365016,
+        "lon": 14.35577748242034,
         "cc": "IT"
       },
       "actor": {
@@ -2844,8 +3534,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Silbersiepe Immobilien",
       "src_geo": {
-        "lat": 50.27780179592445,
-        "lon": 8.633103336814276,
+        "lat": 50.14748776300412,
+        "lon": 9.324511291285784,
         "cc": "DE"
       },
       "actor": {
@@ -2864,8 +3554,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Burns & Bynum",
       "src_geo": {
-        "lat": 39.018442957434004,
-        "lon": -97.84789512774233,
+        "lat": 38.42262929394833,
+        "lon": -97.10813725110243,
         "cc": "US"
       },
       "actor": {
@@ -2884,8 +3574,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "GC Biopharma",
       "src_geo": {
-        "lat": 34.22484311094379,
-        "lon": 127.4038014539652,
+        "lat": 33.94424974715636,
+        "lon": 125.61800891847399,
         "cc": "KR"
       },
       "actor": {
@@ -2904,8 +3594,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "All K Dental Group of Menifee",
       "src_geo": {
-        "lat": 36.366385063893475,
-        "lon": -95.31994815293747,
+        "lat": 36.32141753880787,
+        "lon": -95.88647678317419,
         "cc": "US"
       },
       "actor": {
@@ -2924,8 +3614,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Bedford Swan Hotel and Thermal Spa",
       "src_geo": {
-        "lat": 55.9178579439539,
-        "lon": -5.735462946871384,
+        "lat": 54.4766224284373,
+        "lon": -0.5756348093505101,
         "cc": "GB"
       },
       "actor": {
@@ -2944,8 +3634,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "aeonsemi.com",
       "src_geo": {
-        "lat": 36.271442717430126,
-        "lon": -94.00714158569076,
+        "lat": 35.587202219047484,
+        "lon": -95.78434968617256,
         "cc": "US"
       },
       "actor": {
@@ -2964,8 +3654,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Carlisle High School",
       "src_geo": {
-        "lat": 38.670583762516024,
-        "lon": -93.8884876280833,
+        "lat": 35.758019432117365,
+        "lon": -97.67305264669571,
         "cc": "US"
       },
       "actor": {
@@ -2984,8 +3674,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Ventura Securities Limited",
       "src_geo": {
-        "lat": 20.333053091818865,
-        "lon": 81.10098392067148,
+        "lat": 21.603070952444043,
+        "lon": 81.49296947752792,
         "cc": "IN"
       },
       "actor": {
@@ -3004,8 +3694,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Lucinova",
       "src_geo": {
-        "lat": 34.05396227432338,
-        "lon": 125.53268933388024,
+        "lat": 36.56589000283139,
+        "lon": 130.23358065296523,
         "cc": "KR"
       },
       "actor": {
@@ -3024,8 +3714,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Careernet",
       "src_geo": {
-        "lat": 34.84208361322072,
-        "lon": 126.22857727802412,
+        "lat": 34.089681114448986,
+        "lon": 125.78271399156358,
         "cc": "KR"
       },
       "actor": {
@@ -3044,8 +3734,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Uknowbooks",
       "src_geo": {
-        "lat": 35.21406998114093,
-        "lon": 126.72276055830207,
+        "lat": 35.37187095348574,
+        "lon": 126.70550053607337,
         "cc": "KR"
       },
       "actor": {
@@ -3064,8 +3754,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Teuto Bauelemente GmbH",
       "src_geo": {
-        "lat": 51.64740367701021,
-        "lon": 13.27288423085271,
+        "lat": 52.5281301376662,
+        "lon": 9.864877811976301,
         "cc": "DE"
       },
       "actor": {
@@ -3084,8 +3774,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "AMBASSADOR TOURS & TRAVELS",
       "src_geo": {
-        "lat": 20.85170841526546,
-        "lon": 80.76216913512394,
+        "lat": 20.161874848770175,
+        "lon": 77.59366300666727,
         "cc": "IN"
       },
       "actor": {
@@ -3104,8 +3794,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Blokland Coldstores",
       "src_geo": {
-        "lat": 52.33955987677499,
-        "lon": 4.124189819223186,
+        "lat": 51.437547038720034,
+        "lon": 4.0870546261624074,
         "cc": "NL"
       },
       "actor": {
@@ -3124,8 +3814,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "St Cecelia Interparochial Catholic School",
       "src_geo": {
-        "lat": 38.50451670017675,
-        "lon": -93.56881628872716,
+        "lat": 36.89918089093672,
+        "lon": -92.83506690017886,
         "cc": "US"
       },
       "actor": {
@@ -3144,8 +3834,8 @@ window.CYBER_EVENTS = {
       "type": "ransomware-victim",
       "indicator": "Conrad, Burnett, Norris, & Gordon, LLC",
       "src_geo": {
-        "lat": 35.834857397800846,
-        "lon": -94.29997539193405,
+        "lat": 37.43554105902082,
+        "lon": -94.46532351708154,
         "cc": "US"
       },
       "actor": {
@@ -3155,166 +3845,6 @@ window.CYBER_EVENTS = {
       "victim": {
         "name": "Conrad, Burnett, Norris, & Gordon, LLC",
         "country": "US"
-      }
-    },
-    {
-      "id": "ransomware-http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/5ZqVBUTk0DJLJJMFJdc72SKkHHJRUqesnHMnOSZRP7CSL49HlZiXWjagTVmypO4iyxinwaWKWirxCPZGejLyjBiRG9TRFo0",
-      "ts": "2026-12-27T09:39:18.512Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "Darrois Villey Maillot Brochier",
-      "src_geo": {
-        "lat": 45.57352028372923,
-        "lon": 1.8278370860065705,
-        "cc": "FR"
-      },
-      "actor": {
-        "name": "anubis",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "Darrois Villey Maillot Brochier",
-        "country": "FR"
-      }
-    },
-    {
-      "id": "ransomware-http://gc2djqf4hpk3qe3f6qt3uhzdz4lkiec3537c42kz6unheglhfwcr4oad.onion/#dentons-sirote",
-      "ts": "2026-12-27T01:50:13.334Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "Dentons Sirote",
-      "src_geo": {
-        "lat": 37.38764970040916,
-        "lon": -95.85314804966683,
-        "cc": "US"
-      },
-      "actor": {
-        "name": "RX00RX",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "Dentons Sirote",
-        "country": "US"
-      }
-    },
-    {
-      "id": "ransomware-http://fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion/#goodoc",
-      "ts": "2026-12-27T01:40:46.985Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "굿닥",
-      "src_geo": {
-        "lat": 36.92702101193436,
-        "lon": 126.17301454256759,
-        "cc": "KR"
-      },
-      "actor": {
-        "name": "EXFS",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "굿닥",
-        "country": "KR"
-      }
-    },
-    {
-      "id": "ransomware-http://fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion/#hyun",
-      "ts": "2026-12-27T01:40:15.554Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "법무법인(유한) 현",
-      "src_geo": {
-        "lat": 36.092765924420576,
-        "lon": 126.5450558651963,
-        "cc": "KR"
-      },
-      "actor": {
-        "name": "EXFS",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "법무법인(유한) 현",
-        "country": "KR"
-      }
-    },
-    {
-      "id": "ransomware-http://fqn2t3mjt62j3sofi6rzyr7nxi6suckn64jcnijpytrkjrucqi2vx7qd.onion/#shym",
-      "ts": "2026-12-27T01:39:44.157Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "신영",
-      "src_geo": {
-        "lat": 33.91068341883907,
-        "lon": 129.87429709578248,
-        "cc": "KR"
-      },
-      "actor": {
-        "name": "EXFS",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "신영",
-        "country": "KR"
-      }
-    },
-    {
-      "id": "ransomware-http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion/leak/a72a7846-5505-49fb-8ae5-bcb072a56f1f",
-      "ts": "2026-12-27T01:14:16.671Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "Shanghai EZI Information System",
-      "src_geo": {
-        "lat": 34.61240560386595,
-        "lon": 105.22841348280053,
-        "cc": "CN"
-      },
-      "actor": {
-        "name": "Team13",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "Shanghai EZI Information System",
-        "country": "CN"
-      }
-    },
-    {
-      "id": "ransomware-http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion/leak/c672e3c7-56be-4578-8424-8e6e81cb27f5",
-      "ts": "2026-12-27T01:13:38.391Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "HBN",
-      "src_geo": {
-        "lat": 36.452918503298086,
-        "lon": 102.39422045941545,
-        "cc": "CN"
-      },
-      "actor": {
-        "name": "Team13",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "HBN",
-        "country": "CN"
-      }
-    },
-    {
-      "id": "ransomware-http://ywdgnifpexpd6s3mt37ym4zohg33msociqz7mcgy5quaacgee3o2mfyd.onion/leak/604ba778-5ec1-4390-8b58-d3386427ca38",
-      "ts": "2026-12-27T01:13:03.972Z",
-      "feed": "ransomware.live",
-      "type": "ransomware-victim",
-      "indicator": "ChemPartner",
-      "src_geo": {
-        "lat": 34.49827168622874,
-        "lon": 105.01002977636348,
-        "cc": "CN"
-      },
-      "actor": {
-        "name": "Team13",
-        "confidence": "high"
-      },
-      "victim": {
-        "name": "ChemPartner",
-        "country": "CN"
       }
     },
     {
